@@ -8,6 +8,8 @@ public class TransportManagementBootApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(TransportManagementBootApplication.class, args);
+		
+		System.out.println("hii");
 	}
 
 }
